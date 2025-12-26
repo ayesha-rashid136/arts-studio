@@ -1,0 +1,98 @@
+body{
+    background: linear-gradient(rgb(218, 12, 183),rgb(212, 9, 151),rgb(11, 11, 105));
+     color: #ffffff;
+    min-height: 100vh;
+}
+header{
+    padding: 30px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    list-style: none;
+    display: flex;
+    align-items:center ;
+    gap: 32px;
+}
+#logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size:50px ;
+    font-weight: 500;
+}
+li{
+    font-size: 14px;
+    cursor: pointer;
+}
+#sign up{
+     background-color: #ffffff;
+    padding: 6px 18px;
+    color: #6a1bb1;
+    border-radius: 20px;
+    font-weight: 700;
+}
+    
+}
+.class{
+    padding:40px 90px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.image{
+    width: 52%;
+}
+#color{
+    width: 100%;
+}
+.heading{
+    text-align: right;
+    margin-top: -550px;
+    margin-right: 80px;
+
+}
+#art{
+    font-size:80px ;
+    font-weight:bold ;
+    text-align: right;
+    margin-right: 5px;
+    
+}
+#studio{
+    left: 30px;
+    font-weight: lighter;
+    font-size:60px ;
+    position: relative;
+    display:inline-block;
+    margin-bottom:40px ;
+    margin-top:-5px ;
+    letter-spacing:40px ;
+}
+#button{
+    padding:12px 28px ;
+    background:purple ;
+    border:none ;
+    border-radius:5px ;
+    color:white ;
+    cursor: pointer;
+    font-size: 14px;
+}
+hr{
+    margin-right: 20px;
+ }
+.last{
+    text-align: center;
+    margin-top: 130px;
+    margin-left: 255px;
+    font-size:14px ;
+    max-width:720px ;
+    line-height:1.7 ;
+    color: #d8d8d8;
+}
+#spam{
+  font-size: 25px;
+  line-height: 22px;
+  margin-bottom: 25px;
+} 
